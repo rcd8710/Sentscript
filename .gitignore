@@ -1,0 +1,41 @@
+# Node / frontend
+node_modules/
+dist/
+frontend/dist/
+.cache/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs / coverage / pids
+logs/
+*.log
+coverage/
+*.pid
+*.pid.lock
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python / backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+backend/dist/
+
